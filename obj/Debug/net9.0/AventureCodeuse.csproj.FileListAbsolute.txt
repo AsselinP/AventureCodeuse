@@ -1,0 +1,14 @@
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\AventureCodeuse.GeneratedMSBuildEditorConfig.editorconfig
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\AventureCodeuse.AssemblyInfoInputs.cache
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\AventureCodeuse.AssemblyInfo.cs
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\AventureCodeuse.csproj.CoreCompileInputs.cache
+D:\DOWNLOAD\AventureCodeuse\bin\Debug\net9.0\AventureCodeuse.exe
+D:\DOWNLOAD\AventureCodeuse\bin\Debug\net9.0\AventureCodeuse.deps.json
+D:\DOWNLOAD\AventureCodeuse\bin\Debug\net9.0\AventureCodeuse.runtimeconfig.json
+D:\DOWNLOAD\AventureCodeuse\bin\Debug\net9.0\AventureCodeuse.dll
+D:\DOWNLOAD\AventureCodeuse\bin\Debug\net9.0\AventureCodeuse.pdb
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\AventureCodeuse.dll
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\refint\AventureCodeuse.dll
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\AventureCodeuse.pdb
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\AventureCodeuse.genruntimeconfig.cache
+D:\DOWNLOAD\AventureCodeuse\obj\Debug\net9.0\ref\AventureCodeuse.dll
